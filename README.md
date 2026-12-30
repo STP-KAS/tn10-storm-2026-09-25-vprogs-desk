@@ -102,3 +102,12 @@ The SilverScript stamp is the version trap above. v1.0.0 is the release tag. The
 ## Against the master file
 
 Rechecked while writing this note. `release-candidate` is still `3a61c0ba608b`. vprogs master is still `f9b84a8`. Tic-tac-toe is still `ba05d924`. SilverScript is still `3ed9733`. That matches the board. The live tip rate, the frozen settlement, the two open games, and the unspent exits are measurements from this pass. They belong here.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
